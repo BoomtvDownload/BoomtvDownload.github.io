@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://boomtvdownload.github.io/2-BOOMTV-1.4.apk",
-  "notes": "1.4: إصلاح توقف التطبيق بعد كلمة السر، وشاشة خطأ عربية فيها التفاصيل وزر نسخ، ووضع أمان لو تكرر الخطأ."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "https://github.com/BoomtvDownload/BoomtvDownload.github.io/releases/download/v1.5/BOOMTV-1.5.apk",
+  "notes": "1.5: رسائل التوست صارت بسيطة، حبة صفراء بخط Cairo مع حركة طلوع ونزول. الباقي كيف 1.4."
 }
