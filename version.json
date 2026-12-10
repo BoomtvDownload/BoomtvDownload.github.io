@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://github.com/BoomtvDownload/BoomtvDownload.github.io/releases/download/v1.5/BOOMTV-1.5.apk",
-  "notes": "1.5: رسائل التوست صارت بسيطة، حبة صفراء بخط Cairo مع حركة طلوع ونزول. الباقي كيف 1.4."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://github.com/BoomtvDownload/BoomtvDownload.github.io/releases/download/v1.6/1-BOOMTV-1.6.apk",
+  "notes": "1.6: القنوات والأفلام والمباريات تنزل من ملفات في المستودع، وحماية أقوى للتطبيق."
 }
