@@ -1,0 +1,5 @@
+{
+  "_schema": "movies = مصفوفة الأفلام. كل فيلم: title (مطلوب) | year (اختياري) | poster (رابط صورة) | description (اختياري) | streams (مصفوفة روابط أو كائنات url+quality) | hidden (اختياري true تخفيه)",
+  "_example": {"title": "اسم الفيلم", "year": "2024", "poster": "https://example.com/poster.jpg", "description": "وصف قصير", "streams": [{"url": "https://example.com/movie.m3u8", "quality": "1080p"}]},
+  "movies": []
+}
