@@ -1,0 +1,11 @@
+{
+  "_schema": "channels = مصفوفة القنوات. كل قناة: name (نص مطلوب) | country (كود مثل MA) | category (news, sports, movies, music, kids, entertainment, religious, education, documentary, culture, family, series, comedy, lifestyle, shop, travel, weather, business, general) | logo (رابط صورة اختياري) | streams (مصفوفة روابط نصية أو كائنات url+quality) | hidden (اختياري true تخفي القناة بدون حذفها)",
+  "_example": {
+    "name": "2M",
+    "country": "MA",
+    "category": "general",
+    "logo": "https://example.com/2m.png",
+    "streams": [ { "url": "https://example.com/2m.m3u8", "quality": "576p" } ]
+  },
+  "channels": []
+}
