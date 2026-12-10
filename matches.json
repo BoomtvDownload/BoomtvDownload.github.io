@@ -1,0 +1,5 @@
+{
+  "_schema": "matches = مصفوفة المباريات. كل مباراة: teamA | teamB | kickoff (ISO 8601 مع المنطقة الزمنية، مثال 2026-12-11T20:00:00+01:00) | streamUrl (اختياري، اتركه فاضي لين يبدأ البث) | competition (اختياري) | note (اختياري) | hidden (اختياري)",
+  "_example": {"teamA": "المغرب", "teamB": "مصر", "kickoff": "2026-12-11T20:00:00+01:00", "streamUrl": "", "competition": "كأس", "note": ""},
+  "matches": []
+}
